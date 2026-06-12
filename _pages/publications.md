@@ -3,6 +3,8 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
+- Hui-Yun Deng, Chia-Yun Chiang, Yen-Chen Chen, <b>Yu-Hui Huang</b>. Causal Biomechanical Dependencies for Physically Consistent Locomotion Forecasting. CVPR2026 Workshop: Physically Grounded Human Perception and Modeling.
+
 - Hui-Yun Deng, Chia-Yun Chiang, <b>Yu-Hui Huang</b>. Cross-Modal Quantization of BLIP-2 Using Activation-Aware Weight Quantization. The 26th Workshop on Synthesis And System Integration of Mixed Information Technologies (SASIMI 2025).
 
 - Chia-Lin Chang, Hao-Cheng Hsu, Cen-En Jian, <b>Yu-Hui Huang</b>. Improving Bokeh Simulation on CPUs: Faster Inference and Better Perception. The 26th Workshop on Synthesis And System Integration of Mixed Information Technologies (SASIMI 2025).
