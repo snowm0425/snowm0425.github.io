@@ -3,6 +3,12 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
+- <b>Yu-Hui Huang</b>. Beyond Mutation Coverage: Auditing Verdict Reliability in RTL Generation Benchmarks. NeurIPS 2026 Workshop: AI for Chip Design.
+
+- Guan-Chang Li, Hung-Wei Wang, <b>Yu-Hui Huang</b>. SMART PHOTOGRAPHER. TAAI Domestic Track 2026 (oral). 
+
+- Yu-Chen Cheng, <b>Yu-Hui Huang</b>. Fast 4D Human Mesh Reconstruction for VR Head-Mounted Displays. 2026 International Automatic Control Conference (CACS 2026).
+  
 - Hui-Yun Deng, Chia-Yun Chiang, Yen-Chen Chen, <b>Yu-Hui Huang</b>. Causal Biomechanical Dependencies for Physically Consistent Locomotion Forecasting. CVPR2026 Workshop: Physically Grounded Human Perception and Modeling.
 
 - Hui-Yun Deng, Chia-Yun Chiang, <b>Yu-Hui Huang</b>. Cross-Modal Quantization of BLIP-2 Using Activation-Aware Weight Quantization. The 26th Workshop on Synthesis And System Integration of Mixed Information Technologies (SASIMI 2025).
@@ -16,7 +22,7 @@ permalink: /publications/
 
 - Chun-An Chou and <b>Yu-Hui Huang</b>. Egocentric Cooking Motion Dataset. ICRA2024 Workshop: Cooking Robotics: Perception and motion planning (poster).
   
-- Nhi Tuyet Nguyen, <b>Yu-Hui Huang</b>. Error Correction for Few-shot Semantic Segmentation. TAAI Domestic Track 2023 (oral) 
+- Nhi Tuyet Nguyen, <b>Yu-Hui Huang</b>. Error Correction for Few-shot Semantic Segmentation. TAAI Domestic Track 2023 (oral). 
 
 - <b>Yu-Hui Huang</b>, Marc Proesmans, and Luc Van Gool. Padding Investigations for CNNs in Scene Parsing Tasks. Machine Vision Applications 2023 (oral).
 
