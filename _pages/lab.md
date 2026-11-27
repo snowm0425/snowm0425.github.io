@@ -4,9 +4,6 @@ title: Computer Vision Lab (CVL)
 permalink: /lab/
 ---
 
-**Department of Electrical Engineering**  
-**National Central University, Taiwan**
-
 Welcome to the Computer Vision Lab (CVL)!
 
 Our research focuses on efficient artificial intelligence, 
@@ -214,34 +211,6 @@ Selected research topics include:
 - EEG signal classification
 - LLM-based RTL generation and verification
 - Intelligent robotics and simulation
-<!--
-### Selected Previous Undergraduate Projects
-
-- Real-Time Human Segmentation — Wenjin Don
-- Depth and Semantic Aware Image Generation — Pei-Mao Sun and Han Fu
-- Error Correction for Few-Shot Semantic Segmentation — Nhi Tuyet Nguyen
-  
-
-### Alumni
-
-- Han Fu (Master's Program, Lund University)
-- Pei-Mao Sun (Master's Program, National Taiwan University of Science and Technology)
-
-
-Previous member records — confirm current status before publishing:
-
-Master's Students:
-- Chun An Chou (/images/CA_Chou.jpg)
-- Ching Yen Tseng (/images/CY_Tseng.jpg)
-
-Interns:
-- Nattapat Sudprasert
-- Rattanun Khempimuk
-
-Previously listed collaborators:
-- Google Research
-- Industrial Technology Research Institute (ITRI)
--->
 
 ---
 
@@ -269,5 +238,5 @@ National Central University
 
 **Lab:** Computer Vision Lab (CVL)  
 **Location:** Engineering Building II, NCU  
-**Email:** [yhhuang@ncu.edu.tw](mailto:yhhuang@ncu.edu.tw)  
-**Homepage:** [Personal Website](https://snowm0425.github.io/)
+**Email:** [yhhuang @ ncu.edu.tw]
+
