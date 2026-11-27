@@ -8,6 +8,8 @@ permalink: /publications/
 - Guan-Chang Li, Hung-Wei Wang, <b>Yu-Hui Huang</b>. SMART PHOTOGRAPHER. TAAI Domestic Track 2026 (oral). 
 
 - Yu-Chen Cheng, <b>Yu-Hui Huang</b>. Fast 4D Human Mesh Reconstruction for VR Head-Mounted Displays. 2026 International Automatic Control Conference (CACS 2026).
+
+- Yen-Chen Chen, Chia-Yun Chiang, Hui-Yun Deng, <b>Yu-Hui Huang</b>. Outlier-Aware Mixed PoT/CSD Activation Quantization for Hardware-Efficient Vision-Language Model Inference. The 37th VLSI Design/CAD Symposium (oral).
   
 - Hui-Yun Deng, Chia-Yun Chiang, Yen-Chen Chen, <b>Yu-Hui Huang</b>. Causal Biomechanical Dependencies for Physically Consistent Locomotion Forecasting. CVPR2026 Workshop: Physically Grounded Human Perception and Modeling.
 
