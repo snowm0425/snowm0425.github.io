@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Computer Vision Lab (CVL)
